@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Scrapy
+.scrapy/
+logs/
+output/
+*.json
+*.csv
+
+*.db
+*.jl
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# local settings / secrets
+*.env
+settings_local.py
